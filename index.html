@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>The Last Chance — corrected film</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0e1116;
+      --panel: #171c24;
+      --text: #e8edf4;
+      --muted: #9aa6b5;
+      --link: #8cb4ff;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      min-height: 100%;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 28px 18px 40px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.6rem;
+      font-weight: 600;
+    }
+    p { margin: 0 0 16px; color: var(--muted); line-height: 1.45; }
+    .player {
+      background: var(--panel);
+      border: 1px solid #2a3340;
+      border-radius: 12px;
+      padding: 12px;
+    }
+    video {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #000;
+      border-radius: 8px;
+    }
+    .actions { margin-top: 14px; }
+    a { color: var(--link); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>The Last Chance</h1>
+    <p>Corrected decathlon film. 2 min 32 s, with sound. On an iPhone, tap play. If the browser blocks automatic playback, tap the play button once.</p>
+    <div class="player">
+      <video id="film" controls playsinline webkit-playsinline preload="metadata" poster="media/00m15.5-sprint-form.jpg">
+        <source src="film-corrected.mp4" type="video/mp4">
+        <a href="film-corrected.mp4">Download film-corrected.mp4</a>
+      </video>
+    </div>
+    <p class="actions">
+      <a href="film-corrected.mp4">Direct MP4</a>
+      ·
+      <a href="https://github.com/az9713/grok-4.7-decathlon-animation">Repository</a>
+    </p>
+  </main>
+</body>
+</html>
