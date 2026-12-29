@@ -6,15 +6,15 @@ The published video is a compressed copy of that corrected film: 152 seconds, 12
 
 ## Watch the corrected film
 
-GitHub README pages do not reliably play a committed MP4 inline. Use the direct link if the player below does not start.
+Play the film here: [https://az9713.github.io/grok-4.7-decathlon-animation/](https://az9713.github.io/grok-4.7-decathlon-animation/)
 
-**Direct link:** [film-corrected.mp4](https://raw.githubusercontent.com/az9713/grok-4.7-decathlon-animation/main/film-corrected.mp4)
+That page is a dark HTML player. On an iPhone, open the link and tap play.
+
+**Direct MP4:** [film-corrected.mp4](https://raw.githubusercontent.com/az9713/grok-4.7-decathlon-animation/main/film-corrected.mp4)
 
 The same file on GitHub: [film-corrected.mp4](https://github.com/az9713/grok-4.7-decathlon-animation/blob/main/film-corrected.mp4)
 
-<video controls playsinline preload="metadata" width="100%" src="https://raw.githubusercontent.com/az9713/grok-4.7-decathlon-animation/main/film-corrected.mp4">
-  <a href="https://raw.githubusercontent.com/az9713/grok-4.7-decathlon-animation/main/film-corrected.mp4">Download film-corrected.mp4</a>
-</video>
+The Pages copy of the file: [film-corrected.mp4](https://az9713.github.io/grok-4.7-decathlon-animation/film-corrected.mp4)
 
 ## What changed
 
