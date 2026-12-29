@@ -21,7 +21,7 @@ jobs:
           test -d tmp-upload
           cat tmp-upload/part-00 tmp-upload/part-01 tmp-upload/part-02 tmp-upload/part-03 tmp-upload/part-04 tmp-upload/part-05 tmp-upload/part-06 tmp-upload/part-07 tmp-upload/part-08 tmp-upload/part-09 tmp-upload/part-10 tmp-upload/part-11 tmp-upload/part-12 tmp-upload/part-13 tmp-upload/part-14 tmp-upload/part-15 tmp-upload/part-16 tmp-upload/part-17 tmp-upload/part-18 tmp-upload/part-19 tmp-upload/part-20 tmp-upload/part-21 tmp-upload/part-22 tmp-upload/part-23 tmp-upload/part-24 tmp-upload/part-25 > film-corrected.mp4
           echo "50619710d7beb711331dd26e0b59ad16d4f29cf2a1f437df9a436c94e5c74c77  film-corrected.mp4" | sha256sum -c
-          ffprobe -v error -show_entries format=duration,size -of default=nw=1 film-corrected.mp4
+          test "$(stat -c %s film-corrected.mp4)" = "39732685"
       - name: Commit the assembled film and remove the chunks
         run: |
           git config user.name "github-actions[bot]"
