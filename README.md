@@ -117,6 +117,10 @@ Times are original-film timestamps.
 
 ![Javelin flight](media/01m57.0-javelin-flight.jpg)
 
+Corrected follow-through at 1:56.4, not a fault card: the front sole is on the track and the rear foot is stepping through.
+
+![Corrected javelin follow-through at 1:56.4](media/javelin-116.4.jpg)
+
 ### 2:18.4–2:19.5 — Fall after the win
 
 **Fault.** At 2:18.4 the athlete is standing. At 2:19.2 the body is tipping backward with the feet still on the track. By 2:19.5 he is on his back. The fall is present; the legs needed to give way first.
@@ -145,7 +149,11 @@ These were reviewed and were not treated as faults:
 
 ![Sprint form](media/00m15.5-sprint-form.jpg)
 
+![400 m running](media/01m00.5-400m-running.jpg)
+
 ![Hurdles clearance](media/01m13.8-hurdles-clearance.jpg)
+
+![1500 m running](media/02m04.5-1500m-running.jpg)
 
 ![Medal portrait](media/02m27.5-medal-portrait.jpg)
 
@@ -172,7 +180,8 @@ At about 0:10 and 0:12 a teal blade crosses the block figure on the balcony. At 
 - Replacement shots are softer than the source picture.
 - Box previz was not edited.
 - The plastic character look was left alone.
-- This repository holds the corrected film, the fault record, and the visual cards. It does not include the original source film, the box previz clip, or the Blender project.
+- This repository holds the corrected film, the fault record, the visual cards, and the correction sources under `code/`. It does not include the original source film or the box previz clip.
+- The correction working copy was recovered from the recorded edits. `code/film.py` and `code/rig.py` are the corrected sources. `code/grade.py`, `code/splice.py`, and `code/render_windows.sh` are the grade, splice, and re-render scripts used for the replacement shots. `stage.py`, `titles.py`, and `finish.sh` are the unchanged animation sources used with them.
 
 ## Credits
 
